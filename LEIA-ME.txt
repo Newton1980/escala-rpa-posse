@@ -1,0 +1,18 @@
+ESCALA RPA POSSE — V6.4
+Criação e desenvolvimento: Newton Nascimento
+
+PUBLICAÇÃO PARA COLEGAS
+1. Extraia todos os arquivos deste ZIP em uma pasta.
+2. Publique os arquivos juntos em hospedagem estática HTTPS (ex.: GitHub Pages, Netlify ou Cloudflare Pages).
+3. Abra o endereço HTTPS publicado no Chrome do Android.
+4. Use o menu ⋮ > Adicionar à tela inicial > Instalar (a nomenclatura pode variar).
+5. Compartilhe esse endereço com os colegas. Cada pessoa configura sua escala e perfil.
+
+IMPORTANTE
+- Não há hospedagem ou link público criado automaticamente por este pacote.
+- Faça backup JSON antes de trocar do HTML Downloads para o PWA: o armazenamento pode ser diferente.
+- Depois de instalar, restaure o backup pelo menu Ajustes > Segurança e backup.
+- Google Agenda: exportação .ics manual; não há sincronização automática.
+- Notificações em segundo plano não são garantidas.
+- Não armazene dados de pacientes.
+- Atualizações no mesmo endereço mantêm normalmente os dados do mesmo navegador/origem, mas faça backup antes.
